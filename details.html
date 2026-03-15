@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kursdetaljer | WestCoast Education</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="course-details">
+            <h1 id="detail-title">Kurstitel</h1>
+            <div class="info-box"> <img id="detail-img" src="" alt="Kursrepresentation">
+                <p><strong>Kursnummer:</strong> <span id="detail-code"></span></p>
+                <p><strong>Längd:</strong> <span id="detail-days"></span> dagar </p>
+                <p><strong>Format:</strong> Klassrum eller Distans</p>
+                <p><strong>Planerat datum:</strong> <span id="detail-date"></span></p>
+            </div>
+
+            <div id="booking-section">
+                <h2>Boka kurs</h2>
+                <p>Logga in eller skapa konto för att slutföra bokning.</p>
+                <form id="booking-form">
+                    <input type="text" placeholder="Kundnamn" required>
+                    <input type="text" placeholder="Faktureringsadress" required>
+                    <input type="email" placeholder="E-postadress" required>
+                    <input type="tel" placeholder="Mobilnummer" required>
+
+                    <div class="booking-choice">
+                        <button type="submit" class="btn">Boka Klassrum </button>
+                        <button type="submit" class="btn secondary">Boka Distans </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+   <script src="dist/app.js"></script>
+</body>
+</html>

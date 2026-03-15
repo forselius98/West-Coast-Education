@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | WestCoast Education</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">WestCoast<span>Admin</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Tillbaka till sidan</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h1>Administrationsverktyg</h1>
+
+        <section class="admin-card">
+            <h3>Lägg till ny kurs</h3>
+            <form id="add-course-form">
+                <input type="text" id="new-title" placeholder="Kurstitel" required>
+                <input type="text" id="new-code" placeholder="Kursnummer" required> 
+                <input type="number" id="new-days" placeholder="Antal dagar" required> 
+                <input type="number" id="new-cost" placeholder="Kostnad (SEK)" required> 
+                <button type="submit" class="btn-admin">Spara Kurs </button>
+            </form>
+        </section>
+
+       <section class="admin-card">
+    <h3>Bokade kunder per kurs</h3>
+    <table id="customer-list">
+        <thead>
+            <tr>
+                <th>Kurs</th>
+                <th>Kundnamn</th>
+                <th>E-post</th>
+                <th>Status</th>
+                <th>Åtgärd</th> 
+            </tr>
+        </thead>
+        <tbody></tbody> 
+    </table> <script src="dist/app.js"></script>
+    </main>
+</body>
+</html>
